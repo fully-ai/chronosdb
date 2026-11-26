@@ -1,0 +1,18 @@
+services:
+  chronosdb:
+    build: .
+    container_name: chronosdb
+    ports:
+      - "8080:8080"
+    environment:
+      - CHRONOS_HOST=0.0.0.0
+      - CHRONOS_PORT=8080
+      - CHRONOS_DATA_DIR=/data
+      - CHRONOS_RATE_LIMIT_PER_MIN=600
+      - CHRONOS_SEED_DEMO=true
+    volumes:
+      - chronos_data:/data
+    restart: unless-stopped
+
+volumes:
+  chronos_data:

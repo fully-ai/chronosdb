@@ -1,0 +1,13 @@
+[package]
+name = "chronosdb"
+version = "0.1.0"
+edition = "2021"
+authors = ["Fully AI <357420145+fully-ai@users.noreply.github.com>"]
+description = "High-performance self-hosted time-series & metrics database with Gorilla delta/XOR compression, downsampling rollups, anomaly detection & Query Studio UI"
+license = "MIT"
+repository = "https://github.com/fully-ai/chronosdb"
+readme = "README.md"
+keywords = ["timeseries", "tsdb", "metrics", "compression", "monitoring"]
+categories = ["database-implementations", "Compression", "web-programming::http-server"]
+
+[dependencies]
